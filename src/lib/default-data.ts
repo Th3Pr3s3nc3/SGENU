@@ -1,0 +1,303 @@
+import { SiteData } from "./types";
+
+export const DEFAULT_SITE_DATA: SiteData = {
+  settings: {
+    orgName: "Shakirah Girl Empowerment Network UG",
+    shortName: "SGENU",
+    tagline: "Act today, transform a girl's future",
+    foundedText: "Empowering girls & youth across Uganda since Feb 2022",
+    logoUrl: "https://sgenu.org/wp-content/uploads/2025/04/logo-100-x-100-px-85-x-85-px-1.png",
+    address: "Bukoto, P.O. Box 121000, Kampala, Uganda",
+    phones: ["+256 759 448 337", "+256 774 007 020"],
+    emails: ["info@sgenu.org", "girlempowermentnetworkug@gmail.com"],
+    officeHours: "Mon - Fri: 8:30 AM - 5:00 PM EAT",
+    socials: {
+      facebook: "https://www.facebook.com/profile.php?id=100090875037371",
+      twitter: "https://x.com/EmpowerGirlsUg",
+      linkedin: "https://www.linkedin.com/in/girlempowermentnetworkug/",
+      instagram: "https://www.instagram.com/girlempowermentnetworkug/",
+      tiktok: "https://www.tiktok.com/@girlempowermentnetworkug",
+      youtube: "",
+    },
+    donationConfig: {
+      mtnMomoNumber: "+256 774 007 020",
+      mtnMomoName: "Shakirah Girl Empowerment Network UG",
+      airtelMoneyNumber: "+256 759 448 337",
+      airtelMoneyName: "Shakirah Girl Empowerment Network UG",
+      flutterwavePublicKey: "",
+      pesapalPayLink: "",
+      bankInstructions:
+        "Please reach out to info@sgenu.org or +256 759 448 337 for official NGO bank transfer details and receipts.",
+    },
+    hero: {
+      badge: "UGANDA NON-PROFIT • EST. 2022",
+      titleLine1: "Together, let's empower",
+      titleHighlight: "every girl to thrive",
+      subtitle:
+        "Shakirah Girl Empowerment Network UG (SGENU) equips vulnerable teenage mothers, adolescent girls, and youth across Uganda with education, healthcare, menstrual hygiene support, and practical livelihoods.",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2025/08/sgneu-2.png",
+      supporterCountText: "Join partners & donors creating lasting change across Uganda",
+    },
+    mission: {
+      eyebrow: "OUR MISSION & VISION",
+      titleLine1: "Acting with heart,",
+      titleHighlight: "leaving no girl behind",
+      vision:
+        "To ignite the power in girls by teaching them the skills to thrive and believe in their ability to be unstoppable.",
+      mission: "Leaving no girl behind and unseen — empowering girls to rise with dignity, knowledge, and opportunity.",
+      story:
+        "Since February 2022, SGENU has organized over 11 community outreach initiatives across Uganda, delivering educational scholarships, menstrual hygiene supplies, life-skills training, and mentorship for adolescent girls and young mothers.",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2024/06/Untitled-design-53.png",
+    },
+  },
+  team: [
+    {
+      id: "team-shakirah",
+      name: "Shakirah Munaabi",
+      role: "Executive Director",
+      department: "Leadership",
+      bio: "Shakirah Munaabi, Executive Director of SGENU, leads strategy, community partnerships, and accountable grassroots impact for girls and young mothers across Uganda.",
+      photoUrl: "https://sgenu.org/wp-content/uploads/2025/08/unnamed-2.jpg",
+      email: "info@sgenu.org",
+      linkedin: "https://www.linkedin.com/in/girlempowermentnetworkug/",
+      twitter: "https://x.com/EmpowerGirlsUg",
+      facebook: "https://www.facebook.com/profile.php?id=100090875037371",
+      order: 1,
+      active: true,
+    },
+  ],
+  programs: [
+    {
+      id: "prog-education",
+      slug: "education-scholarships",
+      title: "Education & Scholarships",
+      subtitle: "Bright Future Learning Centers",
+      description:
+        "Bridging gaps in school access with scholarships, books, pens, and community learning support for girls.",
+      fullDescription:
+        "Education is the strongest foundation for long-term independence. Through Bright Future Learning Centers and scholarship packages, SGENU helps girls—including young mothers returning to school—stay enrolled with tuition support, books, pens, and mentorship.",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2025/04/sgenu-education-1024x683.png",
+      icon: "GraduationCap",
+      badgeColor: "#6B195A",
+      goalUsd: 1500,
+      raisedUsd: 420,
+      order: 1,
+      active: true,
+    },
+    {
+      id: "prog-healthcare",
+      slug: "primary-healthcare",
+      title: "Primary Healthcare",
+      subtitle: "Remote Community Outreach",
+      description:
+        "Delivering preventive care, maternal health support, and health education to underserved communities.",
+      fullDescription:
+        "SGENU works with local health workers to improve health outcomes in underserved areas—focusing on maternal and child health, preventive checkups, health awareness, and timely referrals for girls and families.",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2024/06/sgenu-1200-x-800-px-6.png",
+      icon: "HeartPulse",
+      badgeColor: "#D81B8E",
+      goalUsd: 1200,
+      raisedUsd: 310,
+      order: 2,
+      active: true,
+    },
+    {
+      id: "prog-pregnancy-prevention",
+      slug: "teenage-pregnancy-prevention",
+      title: "Teenage Pregnancy Prevention",
+      subtitle: "Empowerment & Reproductive Health",
+      description:
+        "Equipping adolescents with sexual & reproductive health education, mentorship, and safe-space guidance.",
+      fullDescription:
+        "Teenage pregnancy disrupts education and deepens economic vulnerability. Our multi-pronged approach addresses root causes through age-appropriate reproductive health education, school mentorship clubs, and community dialogue.",
+      imageUrl:
+        "https://sgenu.org/wp-content/uploads/2025/04/sgenu-TEENAGE-PREGNACY-PREVENTION-1024x683.png",
+      icon: "ShieldCheck",
+      badgeColor: "#F56A01",
+      goalUsd: 2000,
+      raisedUsd: 650,
+      order: 3,
+      active: true,
+    },
+    {
+      id: "prog-economic",
+      slug: "economic-empowerment",
+      title: "Economic Empowerment",
+      subtitle: "Vocational Skills & Business Grants",
+      description:
+        "Lifting young mothers and women out of poverty through practical skilling, startup capital, and market linkages.",
+      fullDescription:
+        "Economic stability protects girls and families from generational poverty. SGENU combines hands-on vocational training, small business grants, financial literacy, and cooperative mentorship so young women can earn independently.",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2024/04/IMG-20240103-WA0140.jpg",
+      icon: "Briefcase",
+      badgeColor: "#6B195A",
+      goalUsd: 1800,
+      raisedUsd: 500,
+      order: 4,
+      active: true,
+    },
+    {
+      id: "prog-menstrual-hygiene",
+      slug: "menstrual-hygiene-dignity",
+      title: "Menstrual Hygiene & Mentorship",
+      subtitle: "Keeping Every Girl in Class",
+      description:
+        "Providing sanitary kits, dignity workshops, and peer mentorship so periods never interrupt a girl's education.",
+      fullDescription:
+        "Many adolescent girls miss school days every month due to lack of sanitary products and stigma. SGENU distributes reusable and disposable sanitary supplies alongside open, empowering hygiene workshops in schools and communities.",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2025/08/TEENAGE-PREGNANCY.png",
+      icon: "Sparkles",
+      badgeColor: "#D81B8E",
+      goalUsd: 1000,
+      raisedUsd: 380,
+      order: 5,
+      active: true,
+    },
+  ],
+  events: [
+    {
+      id: "evt-school-kits",
+      title: "Back-to-School Kits & Menstrual Hygiene Drive",
+      date: "2026-09-18",
+      location: "Kampala & Wakiso Partner Schools",
+      status: "upcoming",
+      programTag: "Education & Dignity",
+      summary:
+        "Distributing books, pens, and sanitary packs to adolescent girls and supporting teenage mothers re-entering school.",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2025/08/SGENUG-5.png",
+    },
+    {
+      id: "evt-skills-cohort",
+      title: "Young Mothers Vocational Skilling & Mentorship Day",
+      date: "2026-10-12",
+      location: "Bukoto Community Hub, Kampala",
+      status: "upcoming",
+      programTag: "Economic Empowerment",
+      summary:
+        "Hands-on entrepreneurship coaching, peer mentorship circles, and micro-grant readiness sessions for young women.",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2024/04/IMG-20240103-WA0140.jpg",
+    },
+    {
+      id: "evt-community-outreach",
+      title: "Community Dialogue on Teenage Pregnancy Prevention",
+      date: "2025-11-15",
+      location: "Central Uganda Outreach",
+      status: "past",
+      programTag: "Prevention & Health",
+      summary:
+        "Brought together parents, youth leaders, teachers, and girls for an interactive workshop on health, rights, and keeping girls in school.",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2024/06/sgenu-3-1024x768.png",
+    },
+    {
+      id: "evt-health-camp",
+      title: "Adolescent Health & Hygiene Awareness Camp",
+      date: "2025-07-22",
+      location: "Kampala District",
+      status: "past",
+      programTag: "Primary Healthcare",
+      summary:
+        "One-day outreach providing basic health screenings, menstrual hygiene kits, and mentorship sessions with community nurses.",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2023/03/IMG_20221210_122219_555-scaled.jpg",
+    },
+  ],
+  gallery: [
+    {
+      id: "gal-1",
+      title: "Community Outreach Session",
+      category: "Community",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2024/04/IMG-20240329-WA1104.jpg",
+      caption: "Engaging girls and youth during an interactive empowerment workshop.",
+    },
+    {
+      id: "gal-2",
+      title: "Youth Mentorship Circle",
+      category: "Education",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2024/04/IMG-20240329-WA1110.jpg",
+      caption: "Building confidence, leadership, and peer support in schools.",
+    },
+    {
+      id: "gal-3",
+      title: "School Materials Distribution",
+      category: "Education",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2024/04/IMG-20240329-WA0413.jpg",
+      caption: "Providing essential learning supplies to keep girls in class.",
+    },
+    {
+      id: "gal-4",
+      title: "Girls Empowerment Gathering",
+      category: "Community",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2024/04/IMG-20240329-WA1084.jpg",
+      caption: "Moments of joy and solidarity with our partner communities.",
+    },
+    {
+      id: "gal-5",
+      title: "Menstrual Hygiene Workshop",
+      category: "Health",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2024/01/C360_20230310-145409-12-scaled.jpg",
+      caption: "Practical health and dignity education for adolescent girls.",
+    },
+    {
+      id: "gal-6",
+      title: "Vocational Skills Training",
+      category: "Skills",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2024/04/IMG-20240103-WA0095.jpg",
+      caption: "Hands-on livelihood training helping young women build incomes.",
+    },
+    {
+      id: "gal-7",
+      title: "Community Champions",
+      category: "Community",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2024/04/IMG-20240329-WA1010.jpg",
+      caption: "Volunteers and local leaders standing together for girls' rights.",
+    },
+    {
+      id: "gal-8",
+      title: "Field Outreach Moments",
+      category: "Health",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2023/03/IMG_20231020_115816_656-scaled.jpg",
+      caption: "Reaching underserved communities with care and essential supplies.",
+    },
+    {
+      id: "gal-9",
+      title: "Leadership & Life Skills",
+      category: "Skills",
+      imageUrl: "https://sgenu.org/wp-content/uploads/2024/04/C360_20240309-014652-25-scaled.jpg",
+      caption: "Equipping teenage mothers with practical life and business skills.",
+    },
+  ],
+  impactStats: [
+    { id: "stat-1", value: "11+", label: "Community Events Implemented", icon: "Sparkles" },
+    { id: "stat-2", value: "5", label: "Core Empowerment Programs", icon: "Heart" },
+    { id: "stat-3", value: "2022", label: "Serving Uganda Since Feb", icon: "Globe" },
+    { id: "stat-4", value: "100%", label: "Community-Led Grassroots Focus", icon: "Users" },
+  ],
+  testimonials: [
+    {
+      id: "test-1",
+      quote:
+        "SGENU's mentorship and sanitary support gave our learners the confidence to stay in class without missing days or feeling ashamed.",
+      author: "Partner School Teacher",
+      role: "Kampala Outreach Partner",
+      rating: 5,
+    },
+    {
+      id: "test-2",
+      quote:
+        "Through the vocational skilling sessions, young mothers in our community are learning practical trades and supporting their children with dignity.",
+      author: "Community Mobilizer",
+      role: "Bukoto Community Network",
+      rating: 5,
+    },
+    {
+      id: "test-3",
+      quote:
+        "Volunteering with SGENU showed me how direct, compassionate grassroots action can completely change a teenage girl's outlook on her future.",
+      author: "SGENU Volunteer Mentor",
+      role: "Youth & Education Program",
+      rating: 5,
+    },
+  ],
+  submissions: [],
+  donations: [],
+  subscribers: [],
+};

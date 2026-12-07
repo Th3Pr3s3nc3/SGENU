@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --sgenu-purple: #6b195a;
+  --sgenu-purple-deep: #270c21;
+  --sgenu-purple-mid: #531246;
+  --sgenu-rose: #d81b8e;
+  --sgenu-rose-bright: #fb0ec2;
+  --sgenu-cream: #fffae1;
+  --sgenu-blush: #f8f3f7;
+  --sgenu-amber: #f56a01;
+  --sgenu-gold: #fec006;
+  --sgenu-ink: #1e1320;
+  --sgenu-muted: #5f5261;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--sgenu-ink);
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.font-display {
+  font-family: "Plus Jakarta Sans", "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
